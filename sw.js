@@ -1,5 +1,5 @@
-const CACHE = 'goblin-hunt-7078f297db0d';
-const FILES = ["./","assets/index-BsTXoou_.js","assets/index-Bt-peA_G.css","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest","pictures/scout.jpg"];
+const CACHE = 'goblin-hunt-2b36712eee03';
+const FILES = ["./","assets/index-BCqwa2MZ.css","assets/index-dni7cNJg.js","icons/icon-192.png","icons/icon-512.png","icons/maskable-512.png","index.html","manifest.webmanifest","pictures/scout.jpg"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
